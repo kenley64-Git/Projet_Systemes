@@ -3,11 +3,11 @@ cat > PLAN_DE_TRAVAIL.md <<'EOF'
 
 ## Répartition des tâches entre les 5 membres
 
-### 1. Mylove ANDRE (`feat-mylove`) — Menu principal & Assemblage
+### 1. Mylove ANDRE (`feat-mylove`) — Menu principal
 - **Fichiers :** `scripts/convertisseur.sh`, `configs/unites.conf`, `rapport/01-intro-menu.md`
 - **Tâches :** Création du menu interactif, gestion de la boucle `while` pour enchaîner plusieurs conversions et assemblage des 4 modules.
 
-### 2. Kenley CHERY (`feat-kenley`) — Module Longueur
+### 2. Kenley CHERY (`feat-kenley`) — Module Longueur & Assemblage
 - **Fichiers :** `scripts/conv_longueur.sh`, `rapport/02-longueur.md`
 - **Tâches :** Conversions de longueur (mètres <-> kilomètres, centimètres <-> mètres) avec `bc`, gestion des arrondis et des erreurs de saisie.
 
