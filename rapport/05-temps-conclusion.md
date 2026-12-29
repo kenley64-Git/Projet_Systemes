@@ -27,7 +27,7 @@ Pour améliorer ce programme dans une future version, nous proposons :
     **La sauvegarde d'un historique des conversions** dans un fichier journal (`historique.log`) avec la date et l'heure de chaque calcul.
 
 
-## 5.3. Conclusion générale
+## 5.3. Conclusion
 
 Ce projet nous a permis de mettre en pratique la programmation modulaire en **Bash** sous Ubuntu, la manipulation de calculs décimaux avec **`bc`**, ainsi que le travail collaboratif réel sur **GitHub** à l'aide de branches dédiées et de Pull Requests. Le convertisseur obtenu est fiable, extensible et simple d'utilisation.
 
