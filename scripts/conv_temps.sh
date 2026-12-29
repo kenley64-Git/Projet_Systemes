@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Module de conversion de temps (Projet 14)
+# Module de conversion de temps avec validation des entrées (Projet 14)
 
 
 echo ""
@@ -21,7 +21,39 @@ echo "6. Heures (h) -> Secondes (s)"
 
 read -p "Choisissez une conversion (1-6) : " choix_temps
 
+
+if [[ ! "$choix_temps" =~ ^[1-6]$ ]]; then
+
+echo "Erreur : veuillez choisir un numéro entre 1 et 6."
+
+exit 1
+
+fi
+
+
 read -p "Entrez la valeur à convertir : " valeur
+
+valeur=${valeur//,/.}
+
+
+if [[ ! "$valeur" =~ ^-?[0-9]+([.][0-9]+)?$ ]]; then
+
+echo "Erreur : saisie incorrecte. Veuillez entrer un nombre valide."
+
+exit 1
+
+fi
+
+
+est_negatif=$(echo "$valeur < 0" | bc)
+
+if [ "$est_negatif" -eq 1 ]; then
+
+echo "Erreur : une durée ne peut pas être négative."
+
+exit 1
+
+fi
 
 
 case $choix_temps in
@@ -71,12 +103,6 @@ echo "Résultat : $valeur s = $res h"
 res=$(echo "scale=4; $valeur * 3600" | bc)
 
 echo "Résultat : $valeur h = $res s"
-
-;;
-
-*)
-
-echo "Erreur : option invalide."
 
 ;;
 
